@@ -99,6 +99,14 @@ mission: Code. Build. Innovate.
 
 ---
 
+## 🛠️ > featured_projects
+
+| Project | Stack | Highlights |
+|---|---|---|
+| [Docker Swarm Voting App](https://github.com/MohammedKasimi-etu/docker-swarm-voting-app) | Flask · Node.js · C# · Redis · PostgreSQL · Docker | Distributed voting, Docker Compose, three-node Swarm, service replication |
+
+---
+
 ## 🚀 > current_objectives
 
 - Build scalable Full Stack applications.
